@@ -1,0 +1,30 @@
+# Dependencies and build output
+node_modules
+dist
+.vite
+*.tsbuildinfo
+coverage
+
+# Cloudflare
+.wrangler
+.dev.vars
+
+# Secrets and machine-specific settings
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs
+*.log
+
+# Python (tools/voice.py)
+__pycache__
+*.pyc
+.venv
+
+# Editors and operating systems
+.idea
+.vscode
+.DS_Store
+Thumbs.db

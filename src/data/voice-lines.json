@@ -1,0 +1,197 @@
+{
+  "commander": {
+    "welcome": [
+      ["Colonel Piston here. I will be shouting at you today.", "smug"],
+      ["Good news, soldier. We have an army. Bad news. You are in charge of it.", "smug"],
+      ["Boots on, bolts tight. That canyon will not conquer itself.", "happy"]
+    ],
+    "captured": [
+      ["Territory is ours! Someone polish that flag.", "happy"],
+      ["Excellent. More dirt for the empire.", "happy"],
+      ["Zone captured. I barely had to yell.", "smug"],
+      ["That patch of sand has never looked so blue.", "happy"],
+      ["Ours now. Tell the locals. If there are any locals left.", "smug"],
+      ["Flag is up! Production is up! My blood pressure is down!", "happy"]
+    ],
+    "factory": [
+      ["We have their factory! Same machines, better management.", "happy"],
+      ["A factory! Finally, someone to do the actual work.", "smug"],
+      ["Assembly line secured. Smell that? That is the smell of overtime.", "happy"]
+    ],
+    "lost": [
+      ["They took our territory! I was using that!", "angry"],
+      ["Zone lost. I am not angry. I am venting steam.", "angry"],
+      ["That flag is the wrong colour, soldier. Fix it.", "angry"],
+      ["We lost ground. How do you lose ground? It is right there!", "shock"]
+    ],
+    "factoryLost": [
+      ["They stole our factory! With our robots still in the warranty period!", "angry"],
+      ["Factory lost! Do you know how long the paperwork takes?", "shock"]
+    ],
+    "attacked": [
+      ["Our units are under fire! Do something! Preferably something clever.", "shock"],
+      ["Contact! They are shooting at my expensive robots!", "angry"],
+      ["We are being shot at. This is generally considered bad.", "worried"],
+      ["Troops under attack! No, the other troops!", "shock"]
+    ],
+    "building": [
+      ["They are hitting the factory! Protect the machinery!", "angry"],
+      ["Factory under fire! That building has sentimental value!", "worried"]
+    ],
+    "produced": [
+      ["Fresh robots. Try not to dent them immediately.", "smug"],
+      ["Reinforcements ready. Still warm from the press.", "happy"],
+      ["New units off the line. No refunds.", "smug"],
+      ["More troops. Quality control was asleep, but they walk.", "smug"]
+    ],
+    "heavy": [
+      ["Tank ready! Oh, she is beautiful.", "happy"],
+      ["Big gun, big tracks, small brain. Perfect. Send it in.", "happy"],
+      ["Heavy armour delivered. I may shed a drop of oil.", "happy"]
+    ],
+    "enemyAttack": [
+      ["Enemy assault coming in! Look alive! Or look functional!", "shock"],
+      ["Here they come! Hold the line, hold your nerve, hold my cigar!", "shock"],
+      ["The Crimsons are moving. Give them a warm welcome. Very warm.", "angry"]
+    ],
+    "hq": [
+      ["They are attacking headquarters! I am in headquarters!", "panic"],
+      ["The fort is under fire! My office is in there! I am in there!", "panic"],
+      ["Defend the base! I just had the carpets done!", "panic"]
+    ],
+    "hqCritical": [
+      ["The gates will not hold! Get back here, now!", "panic"],
+      ["We are one sneeze away from collapse! Nobody sneeze!", "panic"]
+    ],
+    "breach": [
+      ["Their gates are cracked! Send infantry in and take that fort!", "happy"],
+      ["The enemy fort is wide open! Storm it! Wipe your feet first!", "happy"]
+    ],
+    "bad": [
+      ["No. Just no.", "smug"],
+      ["Did you read the manual? There was a manual.", "smug"],
+      ["I will pretend you did not order that.", "angry"],
+      ["That is not how anything works, soldier.", "smug"]
+    ],
+    "badBoard": [
+      ["That one does not drive. It has wheels, or no hands. Pick someone with hands.", "smug"],
+      ["Robots drive vehicles. Vehicles do not drive vehicles.", "smug"]
+    ],
+    "badMove": [
+      ["It is a turret. It is bolted to the planet. It does not walk.", "angry"],
+      ["You cannot get there from here. You cannot even get there from there.", "smug"]
+    ],
+    "badRepair": [["Only a Spanner can fix that. The others just hit it with a rock.", "smug"]],
+    "hijack": [
+      ["Free vehicle! My favourite price.", "happy"],
+      ["Finders keepers. That is military law.", "smug"],
+      ["Keys were in it. Amateurs.", "smug"]
+    ],
+    "stolen": [
+      ["They drove off in our vehicle! Who left the keys in?", "angry"],
+      ["Hey! That was a rental!", "shock"]
+    ],
+    "driverLost": [
+      ["We lost a driver! There is a perfectly good vehicle out there with no brain in it!", "shock"],
+      ["Driver down! Somebody get in that seat before they do!", "worried"]
+    ],
+    "snipe": [
+      ["Driver removed. Vehicle available. Lightly used.", "happy"],
+      ["Clean shot! Somebody go and collect the prize.", "happy"]
+    ],
+    "bridgeDown": [
+      ["The bridge is out! Hope nobody needed a bridge.", "shock"],
+      ["There goes the bridge. Send an engineer. And an apology.", "worried"]
+    ],
+    "popcap": [
+      ["We are at full strength. Any more and they form a union.", "smug"],
+      ["No room for more robots! Spend some. Wisely.", "worried"]
+    ],
+    "idle": [
+      ["I have seen rust move faster than this.", "smug"],
+      ["Are we waiting for an invitation? Go and take something!", "angry"],
+      ["My cigar is a spark plug. You may ask why. I will not answer.", "smug"],
+      ["In my day we fought uphill, in magnets.", "smug"],
+      ["Silence. I do not like it. It is usually followed by explosions.", "worried"]
+    ],
+    "winning": [
+      ["We hold most of the canyon. Do not get smug. That is my job.", "smug"],
+      ["They are on the ropes! Go for the fort!", "happy"]
+    ],
+    "losing": [
+      ["They own nearly everything. I am starting to take this personally.", "worried"],
+      ["We are losing, soldier. Consider doing the opposite.", "angry"]
+    ],
+    "losses": [
+      ["Stop feeding them our army!", "angry"],
+      ["That is a lot of spare parts on that field. Most of them ours.", "worried"]
+    ],
+    "kills": [
+      ["Scrap metal, every one of them! Glorious!", "happy"],
+      ["Ha! Put that in your recycling bin!", "happy"]
+    ],
+    "poke": [
+      ["Do not touch the moustache.", "angry"],
+      ["What? I am commanding. Look at me command.", "smug"],
+      ["Fingerprints! On my face!", "shock"],
+      ["Poke me again and you are peeling potatoes. For robots. Think about how pointless that is.", "angry"]
+    ],
+    "win": [
+      ["Victory! I never doubted you. I doubted you constantly. Victory!", "happy"],
+      ["The fort is ours! Break out the good oil!", "happy"]
+    ],
+    "lose": [
+      ["We have lost. I will be writing a very long letter.", "worried"],
+      ["Defeat. Tell my toaster I loved her.", "worried"]
+    ]
+  },
+  "announcer": {
+    "start": [["Battle commencing."]],
+    "two": [["Double shift. Production increased."]],
+    "win": [["Enemy headquarters eliminated."]],
+    "lose": [["Headquarters lost. Have a pleasant day."]]
+  },
+  "units": {
+    "flea": {
+      "select": [["Yes yes yes?"], ["Quick! What?"], ["Ready! Been ready!"]],
+      "move": [["Already there!"], ["Zoom!"], ["Race you!"]],
+      "attack": [["Bitey bite!"], ["Really? Me?"]]
+    },
+    "bolt": {
+      "select": [["Yes, boss?"], ["Bolt here."], ["Reporting, mostly."]],
+      "move": [["On our way."], ["Marching."], ["Left, right, other left."]],
+      "attack": [["Open fire!"], ["Shooty time."], ["Aim, then pull. Got it."]]
+    },
+    "sledge": {
+      "select": [["Hmm?"], ["Sledge. Heavy."], ["You called."]],
+      "move": [["Going. Slowly."], ["Ground will shake."], ["Fine."]],
+      "attack": [["Smash."], ["They will be flat."]]
+    },
+    "needle": {
+      "select": [["I see you."], ["Quietly, please."], ["Needle, listening."]],
+      "move": [["Moving. You saw nothing."], ["Finding a view."], ["As you wish."]],
+      "attack": [["One shot."], ["Say goodnight."]]
+    },
+    "fuse": {
+      "select": [["Got a tank for me?"], ["Lit and ready!"], ["Something need exploding?"]],
+      "move": [["Mind the rockets!"], ["Coming through!"], ["Careful, careful."]],
+      "attack": [["Fire in the hole!"], ["Boom delivery!"]]
+    },
+    "scorch": {
+      "select": [["Getting warm."], ["Smells like petrol."], ["Need a light?"]],
+      "move": [["Bringing the heat."], ["Following the smoke."], ["Moving, moving."]],
+      "attack": [["Burn!"], ["Well done, or extra crispy?"]]
+    },
+    "spanner": {
+      "select": [["What broke now?"], ["Technically, yes?"], ["I have tape."]],
+      "move": [["With my toolbox?"], ["Mind the wet paint."], ["On the clock."]],
+      "attack": [["This voids the warranty!"], ["I am an engineer!"]],
+      "repair": [["Good as nearly new."], ["Hold still."], ["Hit it. Then hit it again."]]
+    },
+    "vehicle": {
+      "select": [["Engine running."], ["Where to?"], ["Crew ready."]],
+      "move": [["Rolling."], ["Pedal down!"], ["Making tracks."]],
+      "attack": [["Target in sight!"], ["Loaded!"], ["Firing solution: yes."]]
+    }
+  }
+}
