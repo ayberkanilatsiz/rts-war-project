@@ -3,6 +3,8 @@
 <p align="center"><b>Bayrakları kap. Fabrikaları çalıştır. Karargâhı bas.</b><br>
 Tarayıcında çalışan hızlı ve eğlenceli bir robot strateji oyunu.</p>
 
+<h3 align="center"><a href="https://rustfront.monkeysteam.com">▶ Tarayıcında hemen oyna</a></h3>
+
 <p align="center"><a href="README.md">English</a> · <b>Türkçe</b></p>
 
 <p align="center">

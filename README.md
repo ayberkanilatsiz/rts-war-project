@@ -3,6 +3,8 @@
 <p align="center"><b>Take the flags. Run the factories. Storm the fort.</b><br>
 A fast, funny robot RTS that runs in your browser.</p>
 
+<h3 align="center"><a href="https://rustfront.monkeysteam.com">▶ Play now in your browser</a></h3>
+
 <p align="center"><b>English</b> · <a href="README.tr.md">Türkçe</a></p>
 
 <p align="center">
